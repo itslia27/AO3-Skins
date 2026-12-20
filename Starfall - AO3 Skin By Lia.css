@@ -5,7 +5,7 @@ Starfall - AO3 Skin By Lia
 - Author:            Lia (she/her)
 - AO3 Profile:       im_lia [https://archiveofourown.org/users/im_lia/profile]
 - Posted:            March 9th, 2026
-- Updated:           October 25th, 2026
+- Updated:           October 15th, 2026
 ============================*/
 
 
@@ -88,7 +88,7 @@ hr {
 
 /* ========= Header ========= */
 #header {
-  background-image: url("https://i.pinimg.com/736x/93/5a/33/935a33b7fe78da207ed8fc3ca90fdcc4.jpg");
+  background-image: url("https://i.postimg.cc/0Q6gM2Md/IMG-6673.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center center;
@@ -276,15 +276,16 @@ form.search input[type=submit],
 
 /* Listbox (dashboard modules) */
 .listbox .index {
+  padding: 1.5em;
   background: var(--bg-dark);
-  box-shadow: 0px 0px 3px var(--accent);
+  box-shadow: var(--glow-sm);
 }
 
 .listbox,
 fieldset fieldset.listbox {
   background: var(--bg-card);
-  box-shadow: var(--glow);
-  border: 2px solid var(--accent);
+  box-shadow: none;
+  border: 2px solid var(--accent-link);
   border-radius: var(--radius-big);
 }
 
@@ -304,6 +305,10 @@ fieldset fieldset.listbox {
   overflow: hidden;
 }
 
+.own.user.module.group {
+  background: var(--bg-dark) !important;
+  border: 2px var(--bg-dark) !important;
+}
 
 /* ========= Buttons & Actions ========= */
 .actions a,
@@ -322,10 +327,10 @@ fieldset fieldset.listbox {
 input[type="submit"],
 ul.navigation.actions li a,
 a.action {
-  background: transparent !important;
+  background: var(--bg-dark) !important;
   border: 1px solid var(--accent) !important;
   color: var(--accent) !important;
-  box-shadow: var(--glow-sm) !important;
+  box-shadow: none !important;
   border-radius: var(--radius-btn);
   text-decoration: none !important;
 }
@@ -604,7 +609,7 @@ dd.relationship.tags a {
   background: none;
   color: var(--rating-2) !important;
   font-weight: bold;
-  text-shadow: 0px 0px 3px var(--rating-2);
+  text-shadow: none;
 }
 
 .freeforms .tag,
@@ -647,6 +652,16 @@ ul.tags li a.tag {
   line-height: 1.7;
 }
 
+ul.tags.commas li.warnings::after,
+ul.tags.commas li.relationships::after {
+  color: var(--rating-2) !important;
+}
+
+ul.tags.commas li.characters::after,
+ul.tags.commas li.freeforms::after {
+  color: var(--accent-freeform) !important;
+}
+
 ul.tags li.warnings:first-child:before,
 li.warnings+li.relationships:before,
 li.relationships+li.characters:before,
@@ -660,7 +675,7 @@ li.relationships+li.freeforms:before {
   font-weight: 700;
   font-size: 1.15em;
   letter-spacing: 0.08em;
-  text-shadow: 0 0 6px rgba(168, 199, 247, 0.7);
+  text-shadow: none;
   font-variant: small-caps;
 }
 
@@ -705,6 +720,11 @@ dl.meta {
   border: 1px solid var(--accent);
   box-shadow: none;
   border-radius: var(--radius-big);
+}
+
+#workskin .preface.group h2.title.heading img,
+.header.module h4.heading img {
+  filter: brightness(0) saturate(100%) invert(82%) sepia(18%) saturate(500%) hue-rotate(184deg) brightness(103%) contrast(96%);
 }
 
 /* Stats Icons */
@@ -1257,7 +1277,7 @@ img[src$="/images/skins/iconsets/default/icon_collection.png"] {
 .index .mystery .icon {
   box-sizing: border-box;
   border: 1.5px solid #ddd;
-  box-shadow: inset 0 0 0 3px #fff;
+  box-shadow: inset var(--glow-sm);
   background:
     url("https://i.postimg.cc/0Q6gM2Md/IMG-6673.jpg"),
     linear-gradient(transparent, #ffffff50 45% 55%, transparent)
